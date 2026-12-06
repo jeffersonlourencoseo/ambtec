@@ -48,7 +48,7 @@ Vale contratar quando o empreendimento:
 - **Licença de Operação (LO):** autoriza o funcionamento depois da verificação do cumprimento das condicionantes da LI. Tem prazo de validade e exige renovação.
 - **Licença de Operação Corretiva (LOC):** adequação de empreendimentos que já estão instalados.
 - **LAC e modalidades simplificadas:** para atividades de menor impacto, quando a norma do órgão permite.
-- **Estudos:** EIA/RIMA, RAS, PCA e outros, conforme o porte e a tipologia. Veja o artigo sobre [EIA/RIMA](/blog/eia-rima-estudo-impacto-ambiental) e a [diferença entre LP, LI e LO](/blog/licenca-previa-vs-instalacao-vs-operacao).
+- **Estudos:** EIA/RIMA, RAS, PCA e outros, conforme o porte e a tipologia. Veja o artigo sobre [EIA/RIMA](/blog/eia-rima-estudo-impacto-ambiental/) e a [diferença entre LP, LI e LO](/blog/licenca-previa-vs-instalacao-vs-operacao/).
 
 ## Como funciona o nosso trabalho
 
@@ -65,8 +65,8 @@ Indústrias, construtoras e incorporadoras, loteamentos, hotéis e empreendiment
 
 ## Por que a Ambtec
 
-- **Execução integrada:** licenciamento, [inventário florestal](/servicos/inventario-florestal-e-fauna), [supressão e poda](/servicos/podas-e-supressao-vegetal), [compensação ambiental](/servicos/compensacao-ambiental) e [reflorestamento](/servicos/reflorestamento) com a mesma equipe técnica.
+- **Execução integrada:** licenciamento, [inventário florestal](/servicos/inventario-florestal-e-fauna/), [supressão e poda](/servicos/podas-e-supressao-vegetal/), [compensação ambiental](/servicos/compensacao-ambiental/) e [reflorestamento](/servicos/reflorestamento/) com a mesma equipe técnica.
 - **Mais de 15 anos de atuação** e mais de 200 empreendimentos regularizados no estado.
 - **Responsável técnico habilitado** em cada processo e documentação pronta para o protocolo.
 
-Quer entender o processo antes de contratar? Leia o [guia completo de licenciamento ambiental no Rio de Janeiro](/blog/licenciamento-ambiental) ou veja [se vale a pena contratar consultoria](/blog/licenciamento-com-sem-consultoria). Para regularizar uma empresa que já opera, veja [regularização ambiental de empresas no RJ](/blog/regularizacao-ambiental-empresas-rj).
+Quer entender o processo antes de contratar? Leia o [guia completo de licenciamento ambiental no Rio de Janeiro](/blog/licenciamento-ambiental/) ou veja [se vale a pena contratar consultoria](/blog/licenciamento-com-sem-consultoria/). Para regularizar uma empresa que já opera, veja [regularização ambiental de empresas no RJ](/blog/regularizacao-ambiental-empresas-rj/).

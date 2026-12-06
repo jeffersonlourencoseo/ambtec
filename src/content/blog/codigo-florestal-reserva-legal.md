@@ -17,7 +17,7 @@ Com a crescente fiscalização ambiental e o fortalecimento de instrumentos como
 <div class="my-8 p-6 lg:p-8 bg-neutral-cream rounded-xl border border-neutral-ink/5">
   <p class="text-lg font-display font-bold text-neutral-ink mb-2">Precisa de ajuda com a regularização florestal?</p>
   <p class="text-neutral-ink-muted mb-4">Nossa equipe oferece diagnóstico gratuito.</p>
-  <a href="/contato" class="btn-luxury">Solicitar Proposta Técnica</a>
+  <a href="/contato/" class="btn-luxury">Solicitar Proposta Técnica</a>
 </div>
 
 ## O que é o Código Florestal (Lei 12.651/2012)?
@@ -76,7 +76,7 @@ Para fazer o CAR, o proprietário precisa reunir documentos pessoais, comprovant
 <div class="my-8 p-6 lg:p-8 bg-neutral-cream rounded-xl border border-neutral-ink/5">
   <p class="text-lg font-display font-bold text-neutral-ink mb-2">Precisa de ajuda com o CAR ou PRA?</p>
   <p class="text-neutral-ink-muted mb-4">Protocolamos e acompanhamos todo o processo junto ao INEA.</p>
-  <a href="/contato" class="btn-luxury">Solicitar Proposta Técnica</a>
+  <a href="/contato/" class="btn-luxury">Solicitar Proposta Técnica</a>
 </div>
 
 ## Programa de Regularização Ambiental (PRA)
@@ -138,7 +138,7 @@ Propriedades rurais no Rio de Janeiro que não regularizam sua situação ambien
 <div class="my-8 p-6 lg:p-8 bg-neutral-cream rounded-xl border border-neutral-ink/5">
   <p class="text-lg font-display font-bold text-neutral-ink mb-2">Sua propriedade está regularizada?</p>
   <p class="text-neutral-ink-muted mb-4">Evite multas, embargos e bloqueio de crédito.</p>
-  <a href="/contato" class="btn-luxury">Solicitar Proposta Técnica</a>
+  <a href="/contato/" class="btn-luxury">Solicitar Proposta Técnica</a>
 </div>
 
 ## A Ambtec como Parceira na Regularização Rural
@@ -151,7 +151,7 @@ Se você é proprietário rural no Rio de Janeiro e ainda não regularizou sua p
   <div class="relative z-10">
     <p class="text-xl font-display font-bold mb-3">Regularize seu empreendimento com quem entende</p>
     <p class="text-white/60 mb-6">Mais de 200 processos aprovados no RJ. Diagnóstico gratuito.</p>
-    <a href="/contato" class="btn-luxury-gold">Solicitar Orçamento Agora</a>
+    <a href="/contato/" class="btn-luxury-gold">Solicitar Orçamento Agora</a>
   </div>
 </div>
 
@@ -161,12 +161,12 @@ Entre em contato com a Ambtec e solicite uma proposta técnica para a regulariza
 
 **Serviços:**
 
-- [Reflorestamento e recuperação de áreas degradadas](/servicos/reflorestamento)
-- [Compensação ambiental no Rio de Janeiro](/servicos/compensacao-ambiental)
-- [Supressão vegetal e poda de árvores no RJ](/servicos/podas-e-supressao-vegetal)
+- [Reflorestamento e recuperação de áreas degradadas](/servicos/reflorestamento/)
+- [Compensação ambiental no Rio de Janeiro](/servicos/compensacao-ambiental/)
+- [Supressão vegetal e poda de árvores no RJ](/servicos/podas-e-supressao-vegetal/)
 
 **Artigos relacionados:**
 
-- [CAR: Cadastro Ambiental Rural](/blog/car-cadastro-ambiental)
-- [CAR ativo ou inativo no RJ](/blog/car-ativo-vs-inativo-rj)
-- [Licenciamento ambiental no Rio de Janeiro: guia completo](/blog/licenciamento-ambiental)
+- [CAR: Cadastro Ambiental Rural](/blog/car-cadastro-ambiental/)
+- [CAR ativo ou inativo no RJ](/blog/car-ativo-vs-inativo-rj/)
+- [Licenciamento ambiental no Rio de Janeiro: guia completo](/blog/licenciamento-ambiental/)

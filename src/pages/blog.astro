@@ -32,7 +32,7 @@ const fmt = (d: Date, month: 'short' | 'long' = 'short') => d.toLocaleDateString
       <h2 class="sr-only">Últimos Artigos sobre Licenciamento Ambiental</h2>
 
       {destaque && (
-        <a href={`/blog/${destaque.slug}`} class="reveal group relative block overflow-hidden rounded-[1.75rem] bg-brand-deep text-white">
+        <a href={`/blog/${destaque.slug}/`} class="reveal group relative block overflow-hidden rounded-[1.75rem] bg-brand-deep text-white">
           <img src="/images/hero-ambiental.webp" alt="" aria-hidden="true" class="absolute inset-0 h-full w-full object-cover opacity-30" />
           <div class="absolute inset-0 bg-gradient-to-r from-brand-night via-brand-night/85 to-brand-night/30"></div>
           <div class="topo text-white/[0.06] transition-transform duration-[1.2s] ease-out-expo group-hover:scale-105"></div>
@@ -57,7 +57,7 @@ const fmt = (d: Date, month: 'short' | 'long' = 'short') => d.toLocaleDateString
 
       <div class="mt-6 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
         {demais.map((post) => (
-          <a href={`/blog/${post.slug}`} class="reveal group flex h-full flex-col rounded-[1.75rem] border border-neutral-line bg-white p-3 pb-7 transition-all duration-500 ease-out-expo hover:-translate-y-1 hover:border-brand-mid/25 hover:bg-white hover:shadow-lift">
+          <a href={`/blog/${post.slug}/`} class="reveal group flex h-full flex-col rounded-[1.75rem] border border-neutral-line bg-white p-3 pb-7 transition-all duration-500 ease-out-expo hover:-translate-y-1 hover:border-brand-mid/25 hover:bg-white hover:shadow-lift">
             <article class="flex h-full flex-col">
               <div class="relative mb-6 h-36 overflow-hidden rounded-[1.25rem] bg-brand-deep">
                 <div class="topo text-white/[0.12] transition-transform duration-[1.2s] ease-out-expo group-hover:scale-110"></div>

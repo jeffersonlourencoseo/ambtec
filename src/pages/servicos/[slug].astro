@@ -100,7 +100,7 @@ const outros = (await getCollection('servicos')).filter((s) => s.slug !== servic
   />
 
   <!-- HERO -->
-  <PageHero image crumbs={[{ label: 'Serviços', href: '/servicos' }, { label: servico.data.title }]}>
+  <PageHero image crumbs={[{ label: 'Serviços', href: '/servicos/' }, { label: servico.data.title }]}>
     <span class="rise rise-1 eyebrow eyebrow-light mb-8">Serviço Especializado</span>
     <h1 class="rise rise-2 text-display-lg font-bold text-white">{h1}</h1>
     <p class="rise rise-3 mt-8 max-w-3xl text-lg leading-relaxed text-white/60 md:text-xl">{servico.data.description}</p>
@@ -155,7 +155,7 @@ const outros = (await getCollection('servicos')).filter((s) => s.slug !== servic
               <ul class="mt-4">
                 {outros.map((o) => (
                   <li class="border-b border-neutral-line last:border-0">
-                    <a href={`/servicos/${o.slug}`} class="group flex items-center justify-between gap-4 py-3.5 text-[0.95rem] text-neutral-ink transition-colors hover:text-brand-mid">
+                    <a href={`/servicos/${o.slug}/`} class="group flex items-center justify-between gap-4 py-3.5 text-[0.95rem] text-neutral-ink transition-colors hover:text-brand-mid">
                       {o.data.title}
                       <svg class="h-4 w-4 shrink-0 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6" /></svg>
                     </a>

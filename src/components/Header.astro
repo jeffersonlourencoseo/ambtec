@@ -4,14 +4,14 @@ import { SITE_CONFIG } from '../data/config.ts';
 
 const navLinks = [
   { label: 'Início', href: '/' },
-  { label: 'Quem Somos', href: '/sobre' },
-  { label: 'Serviços', href: '/servicos' },
-  { label: 'Blog', href: '/blog' },
-  { label: 'Contato', href: '/contato' },
+  { label: 'Quem Somos', href: '/sobre/' },
+  { label: 'Serviços', href: '/servicos/' },
+  { label: 'Blog', href: '/blog/' },
+  { label: 'Contato', href: '/contato/' },
 ];
 
 const path = Astro.url.pathname.replace(/\/$/, '') || '/';
-const isActive = (href: string) => (href === '/' ? path === '/' : path === href || path.startsWith(href + '/'));
+const isActive = (raw: string) => { const href = raw.replace(/\/$/, '') || '/'; return href === '/' ? path === '/' : path === href || path.startsWith(href + '/'); };
 ---
 
 <header class="fixed inset-x-0 top-0 z-50 px-3 pt-3 sm:px-5 sm:pt-5" id="main-header">
@@ -42,7 +42,7 @@ const isActive = (href: string) => (href === '/' ? path === '/' : path === href 
       <a href={`tel:${SITE_CONFIG.company.phone}`} class="hidden text-[0.88rem] font-semibold text-neutral-ink-muted transition-colors hover:text-neutral-ink xl:inline">
         {SITE_CONFIG.company.phoneFormatted}
       </a>
-      <a href="/contato" class="btn-luxury !py-3 !pl-5 !pr-2 text-[0.88rem]">
+      <a href="/contato/" class="btn-luxury !py-3 !pl-5 !pr-2 text-[0.88rem]">
         Solicitar diagnóstico
         <span class="inline-flex h-8 w-8 items-center justify-center rounded-full bg-accent-gold text-brand-night">
           <svg class="arr h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7M8 7h9v9" /></svg>
@@ -95,7 +95,7 @@ const isActive = (href: string) => (href === '/' ? path === '/' : path === href 
     </nav>
 
     <div class="px-6 pb-10 pt-8">
-      <a href="/contato" class="btn-luxury-gold w-full">Solicitar diagnóstico</a>
+      <a href="/contato/" class="btn-luxury-gold w-full">Solicitar diagnóstico</a>
       <a href={`tel:${SITE_CONFIG.company.phone}`} class="mt-5 block text-center text-sm font-semibold text-white/60">{SITE_CONFIG.company.phoneFormatted}</a>
     </div>
   </div>

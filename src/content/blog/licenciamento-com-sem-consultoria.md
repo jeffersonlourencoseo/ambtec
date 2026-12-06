@@ -50,7 +50,7 @@ A tentativa de reduzir custos no curto prazo, sem considerar o **custo total do 
 <div class="my-8 p-6 lg:p-8 bg-neutral-cream rounded-xl border border-neutral-ink/5">
   <p class="text-lg font-display font-bold text-neutral-ink mb-2">Não sabe se precisa de consultoria?</p>
   <p class="text-neutral-ink-muted mb-4">Nosso diagnóstico gratuito revela a complexidade real do seu projeto em 24 horas.</p>
-  <a href="/contato" class="btn-luxury">Solicitar Diagnóstico Gratuito</a>
+  <a href="/contato/" class="btn-luxury">Solicitar Diagnóstico Gratuito</a>
 </div>
 
 ---
@@ -109,7 +109,7 @@ Para uma indústria com faturamento de R$ 200.000/mês, a diferença de 10 meses
 <div class="my-8 p-6 lg:p-8 bg-neutral-cream rounded-xl border border-neutral-ink/5">
   <p class="text-lg font-display font-bold text-neutral-ink mb-2">Quer saber o custo exato do seu projeto?</p>
   <p class="text-neutral-ink-muted mb-4">Solicite uma proposta técnica personalizada sem compromisso.</p>
-  <a href="/contato" class="btn-luxury">Solicitar Proposta Técnica</a>
+  <a href="/contato/" class="btn-luxury">Solicitar Proposta Técnica</a>
 </div>
 
 ---
@@ -162,7 +162,7 @@ Se você está em dúvida, faça um diagnóstico ambiental inicial. Ele vai reve
   <div class="relative z-10">
     <p class="text-xl font-display font-bold mb-3">Regularize seu empreendimento com quem entende</p>
     <p class="text-white/60 mb-6">Mais de 200 processos aprovados no RJ. Diagnóstico gratuito.</p>
-    <a href="/contato" class="btn-luxury-gold">Solicitar Orçamento Agora</a>
+    <a href="/contato/" class="btn-luxury-gold">Solicitar Orçamento Agora</a>
   </div>
 </div>
 
@@ -172,10 +172,10 @@ Se você está em dúvida, faça um diagnóstico ambiental inicial. Ele vai reve
 
 **Serviços:**
 
-- [Empresa de licenciamento ambiental no Rio de Janeiro](/servicos/licenciamento-ambiental)
+- [Empresa de licenciamento ambiental no Rio de Janeiro](/servicos/licenciamento-ambiental/)
 
 **Artigos relacionados:**
 
-- [Quanto custa o licenciamento ambiental no RJ](/blog/quanto-custa-licenciamento-ambiental-rj)
-- [Licenciamento ambiental no Rio de Janeiro: guia completo](/blog/licenciamento-ambiental)
-- [Regularização ambiental de empresas no RJ](/blog/regularizacao-ambiental-empresas-rj)
+- [Quanto custa o licenciamento ambiental no RJ](/blog/quanto-custa-licenciamento-ambiental-rj/)
+- [Licenciamento ambiental no Rio de Janeiro: guia completo](/blog/licenciamento-ambiental/)
+- [Regularização ambiental de empresas no RJ](/blog/regularizacao-ambiental-empresas-rj/)

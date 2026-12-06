@@ -30,7 +30,7 @@ Alguns pontos mudam bastante a análise:
 - **Reserva legal e unidades de conservação:** têm regras próprias, que precisam ser verificadas antes do projeto.
 - **Espécies protegidas ou ameaçadas:** podem restringir ou impedir o corte.
 
-Para árvores isoladas em área urbana, como as de quintal, calçada ou condomínio, o caminho costuma ser outro. Veja o guia sobre [poda e remoção de árvore no Rio de Janeiro](/blog/poda-e-remocao-de-arvore-no-rio-de-janeiro-autorizacao).
+Para árvores isoladas em área urbana, como as de quintal, calçada ou condomínio, o caminho costuma ser outro. Veja o guia sobre [poda e remoção de árvore no Rio de Janeiro](/blog/poda-e-remocao-de-arvore-no-rio-de-janeiro-autorizacao/).
 
 ## INEA ou prefeitura: quem analisa
 
@@ -40,7 +40,7 @@ Não existe uma resposta única. A [Lei Complementar 140/2011](https://www.plana
 2. **Onde está a área:** urbana ou rural, dentro ou fora de área protegida.
 3. **Que vegetação existe:** nativa ou exótica e, se for de Mata Atlântica, em que estágio de regeneração.
 
-Protocolar no órgão errado custa tempo. Se o seu empreendimento também precisa de licença, vale fazer o enquadramento das duas coisas juntas. Entenda mais no [guia de licenciamento ambiental](/blog/licenciamento-ambiental) e no texto sobre o [Decreto 50.473/2026](/blog/decreto-50473-2026-licenciamento-ambiental-rj).
+Protocolar no órgão errado custa tempo. Se o seu empreendimento também precisa de licença, vale fazer o enquadramento das duas coisas juntas. Entenda mais no [guia de licenciamento ambiental](/blog/licenciamento-ambiental/) e no texto sobre o [Decreto 50.473/2026](/blog/decreto-50473-2026-licenciamento-ambiental-rj/).
 
 ## Documentos e estudos que costumam ser pedidos
 
@@ -48,10 +48,10 @@ A lista varia conforme o órgão e o caso. Use a relação abaixo para se organi
 
 - documentos do requerente e comprovação de propriedade ou posse do imóvel;
 - planta e arquivos georreferenciados indicando a área de intervenção;
-- caracterização da vegetação e [inventário florestal](/servicos/inventario-florestal-e-fauna), com identificação das espécies e medições;
+- caracterização da vegetação e [inventário florestal](/servicos/inventario-florestal-e-fauna/), com identificação das espécies e medições;
 - levantamento de fauna, quando exigido;
 - projeto ou memorial da obra que justifica a supressão;
-- proposta de [compensação ambiental](/servicos/compensacao-ambiental) ou de plantio;
+- proposta de [compensação ambiental](/servicos/compensacao-ambiental/) ou de plantio;
 - anotação de responsabilidade técnica dos profissionais que assinam os estudos.
 
 Documentação incompleta pode impedir a abertura do processo ou gerar novas exigências.
@@ -70,15 +70,15 @@ Um ponto que ajuda muito: fazer o diagnóstico **antes** do projeto final. Mudar
 
 ## Compensação e reflorestamento
 
-A autorização pode vir acompanhada de compensação, como plantio compensatório ou reposição florestal. O formato depende da área, da vegetação e da norma aplicada. Prevista desde o começo, ela entra no cronograma e no orçamento da obra. Saiba como funciona o [reflorestamento](/blog/reflorestamento-o-que-e-como-funciona-e-quando-e-exigido).
+A autorização pode vir acompanhada de compensação, como plantio compensatório ou reposição florestal. O formato depende da área, da vegetação e da norma aplicada. Prevista desde o começo, ela entra no cronograma e no orçamento da obra. Saiba como funciona o [reflorestamento](/blog/reflorestamento-o-que-e-como-funciona-e-quando-e-exigido/).
 
 ## O que acontece sem autorização
 
-Suprimir vegetação sem autorização, ou além do que foi autorizado, é infração ambiental. As consequências podem incluir multa, embargo da área, apreensão de equipamentos, obrigação de recuperar o dano e, conforme o caso, responsabilização criminal. O problema também pode travar o [licenciamento ambiental](/servicos/licenciamento-ambiental) do empreendimento.
+Suprimir vegetação sem autorização, ou além do que foi autorizado, é infração ambiental. As consequências podem incluir multa, embargo da área, apreensão de equipamentos, obrigação de recuperar o dano e, conforme o caso, responsabilização criminal. O problema também pode travar o [licenciamento ambiental](/servicos/licenciamento-ambiental/) do empreendimento.
 
 ## Como a Ambtec ajuda
 
-A Ambtec reúne o diagnóstico, o inventário, o pedido de autorização, a execução e a compensação. Conheça o serviço de [supressão vegetal e poda no Rio de Janeiro](/servicos/podas-e-supressao-vegetal).
+A Ambtec reúne o diagnóstico, o inventário, o pedido de autorização, a execução e a compensação. Conheça o serviço de [supressão vegetal e poda no Rio de Janeiro](/servicos/podas-e-supressao-vegetal/).
 
 Este conteúdo é informativo e não substitui a análise do seu caso nem a consulta às normas vigentes do órgão competente.
 
@@ -86,6 +86,6 @@ Este conteúdo é informativo e não substitui a análise do seu caso nem a cons
   <div class="relative z-10">
     <p class="text-xl font-display font-bold mb-3">Vai precisar retirar vegetação na sua obra?</p>
     <p class="text-white/60 mb-6">Avaliamos a área e indicamos o caminho da autorização antes do primeiro corte.</p>
-    <a href="/contato" class="btn-luxury-gold">Solicitar diagnóstico</a>
+    <a href="/contato/" class="btn-luxury-gold">Solicitar diagnóstico</a>
   </div>
 </div>

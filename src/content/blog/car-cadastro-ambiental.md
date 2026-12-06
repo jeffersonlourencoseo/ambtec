@@ -25,7 +25,7 @@ Com o avanço da integração entre órgãos fiscalizadores, bancos e cadeias pr
 <div class="my-8 p-6 lg:p-8 bg-neutral-cream rounded-xl border border-neutral-ink/5">
   <p class="text-lg font-display font-bold text-neutral-ink mb-2">Precisa de ajuda com o Cadastro Ambiental Rural?</p>
   <p class="text-neutral-ink-muted mb-4">Nossa equipe oferece diagnóstico gratuito.</p>
-  <a href="/contato" class="btn-luxury">Solicitar Proposta Técnica</a>
+  <a href="/contato/" class="btn-luxury">Solicitar Proposta Técnica</a>
 </div>
 
 ## O que é o CAR?
@@ -81,7 +81,7 @@ Na Ambtec, utilizamos equipamentos de GPS de alta precisão e softwares de geopr
 <div class="my-8 p-6 lg:p-8 bg-neutral-cream rounded-xl border border-neutral-ink/5">
   <p class="text-lg font-display font-bold text-neutral-ink mb-2">Seu shapefile está correto?</p>
   <p class="text-neutral-ink-muted mb-4">Nossa equipe oferece diagnóstico gratuito.</p>
-  <a href="/contato" class="btn-luxury">Solicitar Proposta Técnica</a>
+  <a href="/contato/" class="btn-luxury">Solicitar Proposta Técnica</a>
 </div>
 
 ## O que acontece sem o CAR?
@@ -101,7 +101,7 @@ Propriedades rurais sem o CAR regularizado enfrentam consequências cada vez mai
 <div class="my-8 p-6 lg:p-8 bg-neutral-cream rounded-xl border border-neutral-ink/5">
   <p class="text-lg font-display font-bold text-neutral-ink mb-2">Propriedade com CAR pendente?</p>
   <p class="text-neutral-ink-muted mb-4">Nossa equipe oferece diagnóstico gratuito.</p>
-  <a href="/contato" class="btn-luxury">Solicitar Proposta Técnica</a>
+  <a href="/contato/" class="btn-luxury">Solicitar Proposta Técnica</a>
 </div>
 
 ## Gestão ambiental e regularização rural no RJ
@@ -148,7 +148,7 @@ Quanto antes o cadastro for feito, menores serão os riscos e maiores as oportun
   <div class="relative z-10">
     <p class="text-xl font-display font-bold mb-3">Regularize seu empreendimento com quem entende</p>
     <p class="text-white/60 mb-6">Mais de 200 processos aprovados no RJ. Diagnóstico gratuito.</p>
-    <a href="/contato" class="btn-luxury-gold">Solicitar Orçamento Agora</a>
+    <a href="/contato/" class="btn-luxury-gold">Solicitar Orçamento Agora</a>
   </div>
 </div>
 
@@ -158,11 +158,11 @@ Entre em contato com a Ambtec e solicite uma proposta técnica para o cadastro a
 
 **Serviços:**
 
-- [Reflorestamento e recuperação de áreas degradadas](/servicos/reflorestamento)
-- [Inventário florestal e levantamento de fauna](/servicos/inventario-florestal-e-fauna)
+- [Reflorestamento e recuperação de áreas degradadas](/servicos/reflorestamento/)
+- [Inventário florestal e levantamento de fauna](/servicos/inventario-florestal-e-fauna/)
 
 **Artigos relacionados:**
 
-- [CAR ativo ou inativo no RJ](/blog/car-ativo-vs-inativo-rj)
-- [Código Florestal e reserva legal](/blog/codigo-florestal-reserva-legal)
-- [Licenciamento ambiental no Rio de Janeiro: guia completo](/blog/licenciamento-ambiental)
+- [CAR ativo ou inativo no RJ](/blog/car-ativo-vs-inativo-rj/)
+- [Código Florestal e reserva legal](/blog/codigo-florestal-reserva-legal/)
+- [Licenciamento ambiental no Rio de Janeiro: guia completo](/blog/licenciamento-ambiental/)

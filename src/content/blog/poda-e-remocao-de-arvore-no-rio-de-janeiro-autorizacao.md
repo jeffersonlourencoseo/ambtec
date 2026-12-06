@@ -27,7 +27,7 @@ Em regra, poda, corte e remoção de árvores dependem de autorização, tanto e
 
 - **Árvore na rua, calçada ou praça:** normalmente é competência do município. Pedidos costumam seguir pelos canais da prefeitura.
 - **Árvore em terreno particular:** também costuma exigir autorização da Secretaria Municipal de Meio Ambiente, mesmo em quintal ou condomínio.
-- **Vegetação em área maior, em obra ou em área protegida:** pode envolver o INEA e a [supressão vegetal](/servicos/podas-e-supressao-vegetal), com laudo, inventário e compensação. Em obras, veja como funciona a [autorização de supressão de vegetação (ASV)](/blog/autorizacao-de-supressao-de-vegetacao-rj-asv).
+- **Vegetação em área maior, em obra ou em área protegida:** pode envolver o INEA e a [supressão vegetal](/servicos/podas-e-supressao-vegetal/), com laudo, inventário e compensação. Em obras, veja como funciona a [autorização de supressão de vegetação (ASV)](/blog/autorizacao-de-supressao-de-vegetacao-rj-asv/).
 
 As regras e os procedimentos mudam e variam por município. Confirme a norma vigente do seu município antes de qualquer intervenção.
 
@@ -35,7 +35,7 @@ As regras e os procedimentos mudam e variam por município. Confirme a norma vig
 
 - **Poda:** retirada controlada de galhos, para manutenção, formação ou redução de risco. A boa técnica segue a norma de poda (NBR 16246-1).
 - **Remoção ou corte:** retirada da árvore inteira, em geral de exemplares isolados, quando há risco comprovado, doença ou interferência em infraestrutura.
-- **Supressão vegetal:** retirada de vegetação em área, ligada a obras e empreendimentos, normalmente com autorização específica e [compensação ambiental](/servicos/compensacao-ambiental).
+- **Supressão vegetal:** retirada de vegetação em área, ligada a obras e empreendimentos, normalmente com autorização específica e [compensação ambiental](/servicos/compensacao-ambiental/).
 
 ## Quando a remoção é justificável
 
@@ -53,11 +53,11 @@ O laudo que justifica a intervenção deve ser feito por profissional habilitado
 4. **Execução** com equipe habilitada e destinação correta dos resíduos.
 5. **Relatório final** para comprovar o cumprimento da autorização.
 
-A Ambtec faz todas as etapas, do laudo ao relatório. Conheça o serviço de [supressão vegetal e poda no Rio de Janeiro](/servicos/podas-e-supressao-vegetal).
+A Ambtec faz todas as etapas, do laudo ao relatório. Conheça o serviço de [supressão vegetal e poda no Rio de Janeiro](/servicos/podas-e-supressao-vegetal/).
 
 ## Multas por fazer sem autorização
 
-Cortar ou podar sem a autorização devida é infração ambiental e pode resultar em multa, embargo e responsabilização criminal, além da obrigação de reparar o dano, por exemplo com plantio compensatório. Se a intervenção está ligada a uma obra, ela pode travar também o [licenciamento ambiental](/servicos/licenciamento-ambiental).
+Cortar ou podar sem a autorização devida é infração ambiental e pode resultar em multa, embargo e responsabilização criminal, além da obrigação de reparar o dano, por exemplo com plantio compensatório. Se a intervenção está ligada a uma obra, ela pode travar também o [licenciamento ambiental](/servicos/licenciamento-ambiental/).
 
 ## Perguntas frequentes
 
@@ -74,9 +74,17 @@ Sim, desde que haja autorização e equipe habilitada.
 Procure o órgão competente e faça uma vistoria técnica. O laudo documenta o risco e embasa o pedido.
 
 <div class="my-10 p-6 lg:p-8 bg-brand-deep rounded-xl text-white relative overflow-hidden">
-  <div class="relative z-10">
+  ## Veja também
+
+- [Reflorestamento: o que é e quando é exigido](/blog/reflorestamento-o-que-e-como-funciona-e-quando-e-exigido/)
+- [Inventário florestal e fauna](/servicos/inventario-florestal-e-fauna/)
+- [Serviço de reflorestamento](/servicos/reflorestamento/)
+- [Regularização ambiental de empresas no RJ](/blog/regularizacao-ambiental-empresas-rj/)
+- [Quem somos](/sobre/) e [perguntas frequentes](/faq/)
+
+<div class="relative z-10">
     <p class="text-xl font-display font-bold mb-3">Precisa podar ou remover árvores com autorização?</p>
     <p class="text-white/60 mb-6">Cuidamos do laudo, do pedido e da execução.</p>
-    <a href="/contato" class="btn-luxury-gold">Solicitar orçamento</a>
+    <a href="/contato/" class="btn-luxury-gold">Solicitar orçamento</a>
   </div>
 </div>

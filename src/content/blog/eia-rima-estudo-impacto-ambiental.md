@@ -26,7 +26,7 @@ Empreendimentos que subestimam o EIA/RIMA frequentemente enfrentam reprovações
 <div class="my-8 p-6 lg:p-8 bg-neutral-cream rounded-xl border border-neutral-ink/5">
   <p class="text-lg font-display font-bold text-neutral-ink mb-2">Precisa de ajuda com EIA/RIMA?</p>
   <p class="text-neutral-ink-muted mb-4">Nossa equipe oferece diagnóstico gratuito.</p>
-  <a href="/contato" class="btn-luxury">Solicitar Proposta Técnica</a>
+  <a href="/contato/" class="btn-luxury">Solicitar Proposta Técnica</a>
 </div>
 
 > **Dado relevante:** Conforme análise técnica da Ambtec com base em dados públicos do IBAMA e INEA (2022-2024), a taxa de reprovação ou exigência de complementação de EIA/RIMA elaborados sem assessoria técnica especializada chega a 35% na primeira submissão. Com consultoria especializada, esse índice cai para menos de 5%, reduzindo prazos em até 6 meses e economizando centenas de milhares de reais em retrabalho.
@@ -79,7 +79,7 @@ No RJ, a presença de remanescentes de Mata Atlântica eleva automaticamente o n
 <div class="my-8 p-6 lg:p-8 bg-neutral-cream rounded-xl border border-neutral-ink/5">
   <p class="text-lg font-display font-bold text-neutral-ink mb-2">Não sabe se seu projeto exige EIA/RIMA?</p>
   <p class="text-neutral-ink-muted mb-4">Nossa equipe oferece diagnóstico gratuito.</p>
-  <a href="/contato" class="btn-luxury">Solicitar Proposta Técnica</a>
+  <a href="/contato/" class="btn-luxury">Solicitar Proposta Técnica</a>
 </div>
 
 ## Estrutura do EIA/RIMA
@@ -135,7 +135,7 @@ No Rio de Janeiro, essa etapa é particularmente importante devido à alta densi
 <div class="my-8 p-6 lg:p-8 bg-neutral-cream rounded-xl border border-neutral-ink/5">
   <p class="text-lg font-display font-bold text-neutral-ink mb-2">Quer garantir que seu EIA/RIMA seja aprovado de primeira?</p>
   <p class="text-neutral-ink-muted mb-4">Nossa equipe oferece diagnóstico gratuito.</p>
-  <a href="/contato" class="btn-luxury">Solicitar Proposta Técnica</a>
+  <a href="/contato/" class="btn-luxury">Solicitar Proposta Técnica</a>
 </div>
 
 ## O Processo de Elaboração na Ambtec
@@ -182,7 +182,7 @@ No Rio de Janeiro, onde a pressão sobre os ecossistemas é intensa, a biodivers
   <div class="relative z-10">
     <p class="text-xl font-display font-bold mb-3">Regularize seu empreendimento com quem entende</p>
     <p class="text-white/60 mb-6">Mais de 200 processos aprovados no RJ. Diagnóstico gratuito.</p>
-    <a href="/contato" class="btn-luxury-gold">Solicitar Orçamento Agora</a>
+    <a href="/contato/" class="btn-luxury-gold">Solicitar Orçamento Agora</a>
   </div>
 </div>
 
@@ -194,11 +194,11 @@ Nossa equipe está preparada para conduzir seu estudo com o rigor técnico e o c
 
 **Serviços:**
 
-- [Empresa de licenciamento ambiental no Rio de Janeiro](/servicos/licenciamento-ambiental)
-- [Inventário florestal e levantamento de fauna](/servicos/inventario-florestal-e-fauna)
+- [Empresa de licenciamento ambiental no Rio de Janeiro](/servicos/licenciamento-ambiental/)
+- [Inventário florestal e levantamento de fauna](/servicos/inventario-florestal-e-fauna/)
 
 **Artigos relacionados:**
 
-- [Licença Prévia, de Instalação e de Operação: diferenças](/blog/licenca-previa-vs-instalacao-vs-operacao)
-- [Licenciamento ambiental no Rio de Janeiro: guia completo](/blog/licenciamento-ambiental)
-- [Quanto custa o licenciamento ambiental no RJ](/blog/quanto-custa-licenciamento-ambiental-rj)
+- [Licença Prévia, de Instalação e de Operação: diferenças](/blog/licenca-previa-vs-instalacao-vs-operacao/)
+- [Licenciamento ambiental no Rio de Janeiro: guia completo](/blog/licenciamento-ambiental/)
+- [Quanto custa o licenciamento ambiental no RJ](/blog/quanto-custa-licenciamento-ambiental-rj/)

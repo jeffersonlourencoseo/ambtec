@@ -26,15 +26,15 @@ O licenciamento ambiental não é um produto de prateleira. Uma oficina, uma ind
 1. **Taxa do órgão ambiental:** cobrada pelo INEA ou pela Secretaria Municipal de Meio Ambiente, conforme a tabela oficial vigente. O valor varia com o porte e o potencial poluidor da atividade e com o tipo de licença. Consulte sempre a tabela atual do órgão, que muda.
 2. **Estudos e projetos ambientais:** dependem do que o órgão exige para a atividade, como relatórios simplificados, planos de controle ou EIA/RIMA em casos de maior impacto. Costuma ser a parte mais variável.
 3. **Consultoria técnica:** elaboração dos documentos, protocolo, acompanhamento e resposta às exigências.
-4. **Vistorias e levantamentos de campo:** quando há vegetação, fauna, solo ou recursos hídricos envolvidos, podem ser necessários [inventário florestal](/servicos/inventario-florestal-e-fauna) e outros levantamentos.
-5. **Condicionantes:** o que a licença exige depois, como monitoramento, [compensação ambiental](/servicos/compensacao-ambiental), [reflorestamento](/servicos/reflorestamento) ou relatórios periódicos.
+4. **Vistorias e levantamentos de campo:** quando há vegetação, fauna, solo ou recursos hídricos envolvidos, podem ser necessários [inventário florestal](/servicos/inventario-florestal-e-fauna/) e outros levantamentos.
+5. **Condicionantes:** o que a licença exige depois, como monitoramento, [compensação ambiental](/servicos/compensacao-ambiental/), [reflorestamento](/servicos/reflorestamento/) ou relatórios periódicos.
 
 ## Fatores que fazem o valor variar
 
 - **Porte e potencial poluidor** da atividade.
-- **Tipo e fase da licença:** [LP, LI e LO](/blog/licenca-previa-vs-instalacao-vs-operacao) têm exigências diferentes.
+- **Tipo e fase da licença:** [LP, LI e LO](/blog/licenca-previa-vs-instalacao-vs-operacao/) têm exigências diferentes.
 - **Localização:** área com vegetação nativa, APP, proximidade de unidade de conservação ou de recursos hídricos aumenta a complexidade.
-- **Órgão competente:** INEA ou prefeitura, com tabelas e procedimentos próprios. Veja [quem licencia no RJ](/blog/licenciamento-ambiental).
+- **Órgão competente:** INEA ou prefeitura, com tabelas e procedimentos próprios. Veja [quem licencia no RJ](/blog/licenciamento-ambiental/).
 - **Situação atual:** empreendimento novo, ampliação ou regularização de quem já opera sem licença.
 - **Qualidade da documentação:** processo que volta com exigências várias vezes custa mais em prazo e retrabalho.
 
@@ -42,7 +42,7 @@ O licenciamento ambiental não é um produto de prateleira. Uma oficina, uma ind
 
 O caminho mais seguro é pedir um diagnóstico. Com ele, a consultoria enquadra a atividade, indica a licença e os estudos exigidos e apresenta uma proposta com escopo definido. Desconfie de valores enviados sem nenhuma pergunta sobre a atividade, a área ou a situação do empreendimento.
 
-Na Ambtec, a proposta é enviada depois do diagnóstico, com escopo e cronograma. Veja como funciona o serviço de [licenciamento ambiental](/servicos/licenciamento-ambiental).
+Na Ambtec, a proposta é enviada depois do diagnóstico, com escopo e cronograma. Veja como funciona o serviço de [licenciamento ambiental](/servicos/licenciamento-ambiental/).
 
 ## Como não pagar mais do que o necessário
 
@@ -51,11 +51,11 @@ Na Ambtec, a proposta é enviada depois do diagnóstico, com escopo e cronograma
 - Protocole **documentação completa** para evitar reprotocolo.
 - Responda às exigências do órgão **dentro do prazo**.
 - Planeje as condicionantes junto com o licenciamento, não depois.
-- Avalie [fazer com ou sem consultoria](/blog/licenciamento-com-sem-consultoria) olhando o custo total, não só o valor da proposta.
+- Avalie [fazer com ou sem consultoria](/blog/licenciamento-com-sem-consultoria/) olhando o custo total, não só o valor da proposta.
 
 ## O custo de não licenciar
 
-Operar sem licença ou com licença vencida expõe a empresa a multa, embargo e interdição, e pode travar alvará, financiamento e certificações. Na maioria dos casos, [regularizar antes](/blog/regularizacao-ambiental-empresas-rj) sai mais barato do que responder a uma autuação.
+Operar sem licença ou com licença vencida expõe a empresa a multa, embargo e interdição, e pode travar alvará, financiamento e certificações. Na maioria dos casos, [regularizar antes](/blog/regularizacao-ambiental-empresas-rj/) sai mais barato do que responder a uma autuação.
 
 ## Perguntas frequentes
 
@@ -75,6 +75,6 @@ Dá, mas o risco de reprotocolo e de exigências não atendidas aumenta. Compare
   <div class="relative z-10">
     <p class="text-xl font-display font-bold mb-3">Quer saber quanto custa o licenciamento da sua atividade?</p>
     <p class="text-white/60 mb-6">Faça o diagnóstico e receba uma proposta com escopo definido.</p>
-    <a href="/contato" class="btn-luxury-gold">Solicitar diagnóstico</a>
+    <a href="/contato/" class="btn-luxury-gold">Solicitar diagnóstico</a>
   </div>
 </div>

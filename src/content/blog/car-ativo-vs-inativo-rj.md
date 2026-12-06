@@ -44,7 +44,7 @@ Entender as diferenças entre ativo, inativo e pendente, saber como verificar o 
 <div class="my-8 p-6 lg:p-8 bg-neutral-cream rounded-xl border border-neutral-ink/5">
   <p class="text-lg font-display font-bold text-neutral-ink mb-2">Precisa de ajuda com a regularização do CAR?</p>
   <p class="text-neutral-ink-muted mb-4">Nossa equipe oferece diagnóstico gratuito.</p>
-  <a href="/contato" class="btn-luxury">Solicitar Proposta Técnica</a>
+  <a href="/contato/" class="btn-luxury">Solicitar Proposta Técnica</a>
 </div>
 
 ## Como verificar o status do seu CAR
@@ -73,7 +73,7 @@ Entender por que um CAR é inativado é o primeiro passo para evitar o problema 
 <div class="my-8 p-6 lg:p-8 bg-neutral-cream rounded-xl border border-neutral-ink/5">
   <p class="text-lg font-display font-bold text-neutral-ink mb-2">Não sabe o motivo da inativação do seu CAR?</p>
   <p class="text-neutral-ink-muted mb-4">Fazemos diagnóstico completo e indicamos o caminho mais rápido para reativação.</p>
-  <a href="/contato" class="btn-luxury">Solicitar Proposta Técnica</a>
+  <a href="/contato/" class="btn-luxury">Solicitar Proposta Técnica</a>
 </div>
 
 ## Impactos práticos de cada status na vida do produtor
@@ -124,7 +124,7 @@ O investimento para reativação parte de R$ 1.800 para casos simples (apenas co
 <div class="my-8 p-6 lg:p-8 bg-neutral-cream rounded-xl border border-neutral-ink/5">
   <p class="text-lg font-display font-bold text-neutral-ink mb-2">Quer saber o custo exato da reativação do seu CAR?</p>
   <p class="text-neutral-ink-muted mb-4">Diagnóstico gratuito sem compromisso.</p>
-  <a href="/contato" class="btn-luxury">Solicitar Proposta Técnica</a>
+  <a href="/contato/" class="btn-luxury">Solicitar Proposta Técnica</a>
 </div>
 
 ## Diferença entre CAR inativo e cancelado
@@ -159,7 +159,7 @@ Se você é produtor rural no Rio de Janeiro e não sabe o status do seu CAR, a 
   <div class="relative z-10">
     <p class="text-xl font-display font-bold mb-3">Regularize seu empreendimento com quem entende</p>
     <p class="text-white/60 mb-6">Mais de 200 processos aprovados no RJ. Diagnóstico gratuito.</p>
-    <a href="/contato" class="btn-luxury-gold">Solicitar Orçamento Agora</a>
+    <a href="/contato/" class="btn-luxury-gold">Solicitar Orçamento Agora</a>
   </div>
 </div>
 
@@ -169,10 +169,10 @@ Se você é produtor rural no Rio de Janeiro e não sabe o status do seu CAR, a 
 
 **Serviços:**
 
-- [Reflorestamento e recuperação de áreas degradadas](/servicos/reflorestamento)
+- [Reflorestamento e recuperação de áreas degradadas](/servicos/reflorestamento/)
 
 **Artigos relacionados:**
 
-- [CAR: Cadastro Ambiental Rural](/blog/car-cadastro-ambiental)
-- [Código Florestal e reserva legal](/blog/codigo-florestal-reserva-legal)
-- [Licenciamento ambiental no Rio de Janeiro: guia completo](/blog/licenciamento-ambiental)
+- [CAR: Cadastro Ambiental Rural](/blog/car-cadastro-ambiental/)
+- [Código Florestal e reserva legal](/blog/codigo-florestal-reserva-legal/)
+- [Licenciamento ambiental no Rio de Janeiro: guia completo](/blog/licenciamento-ambiental/)

@@ -44,4 +44,4 @@ Nossa equipe técnica desenvolve planos de compensação ambiental personalizado
 
 5. **Regularização Final:** Preparamos todos os relatórios técnicos, certificações e documentação necessária para comprovar junto aos órgãos fiscalizadores o cumprimento integral da compensação ambiental.
 
-A compensação costuma andar junto com o [licenciamento ambiental](/servicos/licenciamento-ambiental), a [supressão de vegetação](/servicos/podas-e-supressao-vegetal) e o [reflorestamento](/servicos/reflorestamento). Com a Ambtec, tudo é feito pela mesma equipe, de forma técnica e documentada, o que reduz o risco de embargos e sanções futuras.
+A compensação costuma andar junto com o [licenciamento ambiental](/servicos/licenciamento-ambiental/), a [supressão de vegetação](/servicos/podas-e-supressao-vegetal/) e o [reflorestamento](/servicos/reflorestamento/). Com a Ambtec, tudo é feito pela mesma equipe, de forma técnica e documentada, o que reduz o risco de embargos e sanções futuras.

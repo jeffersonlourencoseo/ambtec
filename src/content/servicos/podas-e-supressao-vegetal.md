@@ -48,7 +48,7 @@ Sombra, queda de folhas, frutos ou raízes não justificam a supressão total. N
 
 ## Inventário florestal e compensação
 
-Quando a supressão é de vegetação em área, o órgão normalmente exige [inventário florestal](/servicos/inventario-florestal-e-fauna) para quantificar o que será retirado, e pode condicionar a autorização à [compensação ambiental](/servicos/compensacao-ambiental) e ao [reflorestamento](/servicos/reflorestamento). Como fazemos as três etapas, o inventário, a autorização e o plantio compensatório saem alinhados.
+Quando a supressão é de vegetação em área, o órgão normalmente exige [inventário florestal](/servicos/inventario-florestal-e-fauna/) para quantificar o que será retirado, e pode condicionar a autorização à [compensação ambiental](/servicos/compensacao-ambiental/) e ao [reflorestamento](/servicos/reflorestamento/). Como fazemos as três etapas, o inventário, a autorização e o plantio compensatório saem alinhados.
 
 ## Quem pode executar
 
@@ -56,4 +56,4 @@ O serviço deve ser feito por profissionais legalmente habilitados (engenheiro f
 
 ## Integrado ao licenciamento
 
-Na Ambtec, supressão e poda não são um serviço isolado: fazem parte do [licenciamento ambiental](/servicos/licenciamento-ambiental) do seu empreendimento. Quando a supressão é condicionante da licença, a equipe que conhece o projeto aprovado garante que autorização, corte e compensação estejam alinhados. Para obras, leia o guia da [autorização de supressão de vegetação (ASV) no RJ](/blog/autorizacao-de-supressao-de-vegetacao-rj-asv). Veja também nosso guia sobre [poda e remoção de árvore no Rio de Janeiro](/blog/poda-e-remocao-de-arvore-no-rio-de-janeiro-autorizacao).
+Na Ambtec, supressão e poda não são um serviço isolado: fazem parte do [licenciamento ambiental](/servicos/licenciamento-ambiental/) do seu empreendimento. Quando a supressão é condicionante da licença, a equipe que conhece o projeto aprovado garante que autorização, corte e compensação estejam alinhados. Para obras, leia o guia da [autorização de supressão de vegetação (ASV) no RJ](/blog/autorizacao-de-supressao-de-vegetacao-rj-asv/). Veja também nosso guia sobre [poda e remoção de árvore no Rio de Janeiro](/blog/poda-e-remocao-de-arvore-no-rio-de-janeiro-autorizacao/).

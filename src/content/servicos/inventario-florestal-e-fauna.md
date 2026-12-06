@@ -55,4 +55,4 @@ Nossos inventários seguem protocolos científicos reconhecidos e normas técnic
 
 5. **Elaboração de Relatórios Técnicos:** Produzimos relatórios completos com descrição metodológica, resultados, discussão, conclusões e recomendações técnicas. A documentação está pronta para protocolo em licenciamentos, regularizações e publicações científicas.
 
-As informações obtidas em nossos inventários servem como insumo fundamental para o [licenciamento ambiental](/servicos/licenciamento-ambiental), a [supressão vegetal autorizada](/servicos/podas-e-supressao-vegetal), a [compensação ambiental](/servicos/compensacao-ambiental), a conservação da biodiversidade e o atendimento às exigências legais dos órgãos ambientais.
+As informações obtidas em nossos inventários servem como insumo fundamental para o [licenciamento ambiental](/servicos/licenciamento-ambiental/), a [supressão vegetal autorizada](/servicos/podas-e-supressao-vegetal/), a [compensação ambiental](/servicos/compensacao-ambiental/), a conservação da biodiversidade e o atendimento às exigências legais dos órgãos ambientais.

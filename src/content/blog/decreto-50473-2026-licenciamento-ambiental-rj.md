@@ -23,7 +23,7 @@ Segundo o que foi divulgado, o decreto **adequa o SELCA e os demais procedimento
 
 ## Como fica a relação com LP, LI e LO
 
-O licenciamento tradicional por fases, com [Licença Prévia, de Instalação e de Operação](/blog/licenca-previa-vs-instalacao-vs-operacao), continua sendo a referência para muitas atividades, ao lado de modalidades simplificadas como a LAC. O que muda para cada empreendimento depende de porte, tipologia e potencial poluidor. Por isso não dá para generalizar: confirme o enquadramento da sua atividade.
+O licenciamento tradicional por fases, com [Licença Prévia, de Instalação e de Operação](/blog/licenca-previa-vs-instalacao-vs-operacao/), continua sendo a referência para muitas atividades, ao lado de modalidades simplificadas como a LAC. O que muda para cada empreendimento depende de porte, tipologia e potencial poluidor. Por isso não dá para generalizar: confirme o enquadramento da sua atividade.
 
 ## O que fazer agora
 
@@ -32,20 +32,28 @@ O licenciamento tradicional por fases, com [Licença Prévia, de Instalação e 
 3. **Se tem processo em andamento,** pergunte ao órgão ou à sua consultoria como as regras de transição se aplicam ao seu caso.
 4. **Se vai começar um processo novo,** planeje o licenciamento com a modalidade correta desde o início, para evitar reprotocolo.
 
-Uma [consultoria de licenciamento ambiental](/servicos/licenciamento-ambiental) pode fazer esse enquadramento e acompanhar o processo no portal do INEA.
+Uma [consultoria de licenciamento ambiental](/servicos/licenciamento-ambiental/) pode fazer esse enquadramento e acompanhar o processo no portal do INEA.
 
 ## Onde acompanhar
 
-O requerimento e o acompanhamento do processo são feitos de forma digital no portal de licenciamento do INEA. Para entender a divisão entre INEA e prefeituras, leia nosso [guia de licenciamento ambiental no Rio de Janeiro](/blog/licenciamento-ambiental).
+O requerimento e o acompanhamento do processo são feitos de forma digital no portal de licenciamento do INEA. Para entender a divisão entre INEA e prefeituras, leia nosso [guia de licenciamento ambiental no Rio de Janeiro](/blog/licenciamento-ambiental/).
 
 ## Aviso importante
 
 Este artigo é informativo e resume informações públicas sobre o decreto. Ele não substitui a leitura do texto oficial nem a análise do seu caso. Antes de decidir, confira o decreto na íntegra e as orientações atuais do INEA.
 
 <div class="my-10 p-6 lg:p-8 bg-brand-deep rounded-xl text-white relative overflow-hidden">
-  <div class="relative z-10">
+  ## Veja também
+
+- [Quanto custa o licenciamento ambiental no RJ](/blog/quanto-custa-licenciamento-ambiental-rj/)
+- [EIA/RIMA: quando o estudo de impacto é exigido](/blog/eia-rima-estudo-impacto-ambiental/)
+- [Licenciamento com ou sem consultoria](/blog/licenciamento-com-sem-consultoria/)
+- [Compensação ambiental](/servicos/compensacao-ambiental/)
+- [Perguntas frequentes sobre licenciamento](/faq/)
+
+<div class="relative z-10">
     <p class="text-xl font-display font-bold mb-3">Sua licença é afetada pelo novo decreto?</p>
     <p class="text-white/60 mb-6">Fazemos o enquadramento da sua atividade e indicamos o caminho.</p>
-    <a href="/contato" class="btn-luxury-gold">Falar com um especialista</a>
+    <a href="/contato/" class="btn-luxury-gold">Falar com um especialista</a>
   </div>
 </div>

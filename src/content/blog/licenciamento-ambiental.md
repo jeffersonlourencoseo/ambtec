@@ -53,7 +53,7 @@ Além dessas, existem licenças específicas como a **Licença de Operação Cor
 <div class="my-8 p-6 lg:p-8 bg-neutral-cream rounded-xl border border-neutral-ink/5">
   <p class="text-lg font-display font-bold text-neutral-ink mb-2">Precisa de ajuda com licenciamento ambiental?</p>
   <p class="text-neutral-ink-muted mb-4">Nossa equipe oferece diagnóstico gratuito.</p>
-  <a href="/contato" class="btn-luxury">Solicitar Proposta Técnica</a>
+  <a href="/contato/" class="btn-luxury">Solicitar Proposta Técnica</a>
 </div>
 
 ## Quem licencia no Rio de Janeiro: INEA ou prefeitura?
@@ -64,7 +64,7 @@ A competência depende do porte e do impacto da atividade:
 - **Secretarias Municipais de Meio Ambiente:** licenciam atividades de impacto local, no município onde o empreendimento está, como a SMAC na capital. Parte dos municípios licencia por delegação do estado.
 - **IBAMA:** atua em empreendimentos de competência federal.
 
-Antes de protocolar, é preciso enquadrar a atividade e confirmar o órgão competente, porque protocolar no órgão errado atrasa o processo. Esse enquadramento faz parte do [diagnóstico da Ambtec](/servicos/licenciamento-ambiental).
+Antes de protocolar, é preciso enquadrar a atividade e confirmar o órgão competente, porque protocolar no órgão errado atrasa o processo. Esse enquadramento faz parte do [diagnóstico da Ambtec](/servicos/licenciamento-ambiental/).
 
 ## Quem precisa de Licenciamento Ambiental?
 
@@ -98,7 +98,7 @@ Por outro lado, a regularização ambiental é um diferencial competitivo. Empre
 <div class="my-8 p-6 lg:p-8 bg-neutral-cream rounded-xl border border-neutral-ink/5">
   <p class="text-lg font-display font-bold text-neutral-ink mb-2">Quer evitar multas e embargos?</p>
   <p class="text-neutral-ink-muted mb-4">Nossa equipe oferece diagnóstico gratuito.</p>
-  <a href="/contato" class="btn-luxury">Solicitar Proposta Técnica</a>
+  <a href="/contato/" class="btn-luxury">Solicitar Proposta Técnica</a>
 </div>
 
 ## O processo de licenciamento passo a passo
@@ -140,18 +140,18 @@ A gestão ambiental não termina com a LO. **Monitoramento periódico**, apresen
 <div class="my-8 p-6 lg:p-8 bg-neutral-cream rounded-xl border border-neutral-ink/5">
   <p class="text-lg font-display font-bold text-neutral-ink mb-2">Não sabe por onde começar?</p>
   <p class="text-neutral-ink-muted mb-4">Nossa equipe oferece diagnóstico gratuito.</p>
-  <a href="/contato" class="btn-luxury">Solicitar Proposta Técnica</a>
+  <a href="/contato/" class="btn-luxury">Solicitar Proposta Técnica</a>
 </div>
 
 ## Novidade: Decreto 50.473/2026 e o novo licenciamento no RJ
 
-Em setembro de 2026 foi publicado o **Decreto Estadual nº 50.473/2026**, que atualiza o Sistema Estadual de Licenciamento Ambiental (SELCA) e adequa os procedimentos de controle ambiental do estado à Lei Geral do Licenciamento Ambiental. Entre as modalidades previstas está a **Licença Ambiental Integrada (LAI)**, concedida antes de iniciar a implantação do empreendimento. Leia mais em [o que muda com o Decreto 50.473/2026](/blog/decreto-50473-2026-licenciamento-ambiental-rj).
+Em setembro de 2026 foi publicado o **Decreto Estadual nº 50.473/2026**, que atualiza o Sistema Estadual de Licenciamento Ambiental (SELCA) e adequa os procedimentos de controle ambiental do estado à Lei Geral do Licenciamento Ambiental. Entre as modalidades previstas está a **Licença Ambiental Integrada (LAI)**, concedida antes de iniciar a implantação do empreendimento. Leia mais em [o que muda com o Decreto 50.473/2026](/blog/decreto-50473-2026-licenciamento-ambiental-rj/).
 
 O texto do decreto é extenso e as regras de transição dependem de cada atividade. Antes de iniciar ou renovar um processo, confirme a regra que vale para o seu caso com o órgão ou com uma consultoria.
 
 ## Como contratar uma consultoria de licenciamento
 
-Quem não tem equipe técnica própria costuma contratar uma consultoria, que elabora os estudos, protocola e responde às exigências do órgão. Veja quando [vale a pena contratar consultoria](/blog/licenciamento-com-sem-consultoria) e quanto [custa o licenciamento ambiental no RJ](/blog/quanto-custa-licenciamento-ambiental-rj). Para empresas que já operam sem licença, leia [regularização ambiental de empresas no RJ](/blog/regularizacao-ambiental-empresas-rj).
+Quem não tem equipe técnica própria costuma contratar uma consultoria, que elabora os estudos, protocola e responde às exigências do órgão. Veja quando [vale a pena contratar consultoria](/blog/licenciamento-com-sem-consultoria/) e quanto [custa o licenciamento ambiental no RJ](/blog/quanto-custa-licenciamento-ambiental-rj/). Para empresas que já operam sem licença, leia [regularização ambiental de empresas no RJ](/blog/regularizacao-ambiental-empresas-rj/).
 
 ## Perguntas Frequentes sobre Licenciamento Ambiental
 
@@ -185,6 +185,6 @@ Entre em contato conosco e solicite uma proposta técnica para o licenciamento a
   <div class="relative z-10">
     <p class="text-xl font-display font-bold mb-3">Regularize seu empreendimento com quem entende</p>
     <p class="text-white/60 mb-6">Mais de 200 processos aprovados no RJ. Diagnóstico gratuito.</p>
-    <a href="/contato" class="btn-luxury-gold">Solicitar Orçamento Agora</a>
+    <a href="/contato/" class="btn-luxury-gold">Solicitar Orçamento Agora</a>
   </div>
 </div>

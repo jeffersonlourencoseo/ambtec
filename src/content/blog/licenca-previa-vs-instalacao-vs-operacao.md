@@ -27,7 +27,7 @@ Neste artigo, vamos desmistificar cada uma dessas licenças e apresentar um guia
 <div class="my-8 p-6 lg:p-8 bg-neutral-cream rounded-xl border border-neutral-ink/5">
   <p class="text-lg font-display font-bold text-neutral-ink mb-2">Precisa de ajuda com o planejamento do licenciamento?</p>
   <p class="text-neutral-ink-muted mb-4">Nossa equipe oferece diagnóstico gratuito para definir a melhor estratégia LP → LI → LO.</p>
-  <a href="/contato" class="btn-luxury">Solicitar Proposta Técnica</a>
+  <a href="/contato/" class="btn-luxury">Solicitar Proposta Técnica</a>
 </div>
 
 ## Definição em 60 segundos
@@ -82,7 +82,7 @@ Qualquer atividade além disso sem LI configura construção ilegal, sujeita a i
 <div class="my-8 p-6 lg:p-8 bg-neutral-cream rounded-xl border border-neutral-ink/5">
   <p class="text-lg font-display font-bold text-neutral-ink mb-2">Projetos técnicos ambientais travando sua LI?</p>
   <p class="text-neutral-ink-muted mb-4">Nossa equipe oferece diagnóstico gratuito.</p>
-  <a href="/contato" class="btn-luxury">Solicitar Proposta Técnica</a>
+  <a href="/contato/" class="btn-luxury">Solicitar Proposta Técnica</a>
 </div>
 
 ## A Licença de Operação (LO) em detalhe
@@ -130,7 +130,7 @@ Além disso, a empresa fica impedida de acessar **financiamentos** e participar 
 <div class="my-8 p-6 lg:p-8 bg-neutral-cream rounded-xl border border-neutral-ink/5">
   <p class="text-lg font-display font-bold text-neutral-ink mb-2">Revisando documentação para renovação da LO?</p>
   <p class="text-neutral-ink-muted mb-4">Nossa equipe oferece diagnóstico gratuito.</p>
-  <a href="/contato" class="btn-luxury">Solicitar Proposta Técnica</a>
+  <a href="/contato/" class="btn-luxury">Solicitar Proposta Técnica</a>
 </div>
 
 ## Cronograma típico de licenciamento no RJ
@@ -169,7 +169,7 @@ Se você está planejando um empreendimento no Rio de Janeiro e não sabe por on
   <div class="relative z-10">
     <p class="text-xl font-display font-bold mb-3">Regularize seu empreendimento com quem entende</p>
     <p class="text-white/60 mb-6">Mais de 200 processos aprovados no RJ. Diagnóstico gratuito.</p>
-    <a href="/contato" class="btn-luxury-gold">Solicitar Orçamento Agora</a>
+    <a href="/contato/" class="btn-luxury-gold">Solicitar Orçamento Agora</a>
   </div>
 </div>
 
@@ -179,10 +179,10 @@ Se você está planejando um empreendimento no Rio de Janeiro e não sabe por on
 
 **Serviços:**
 
-- [Empresa de licenciamento ambiental no Rio de Janeiro](/servicos/licenciamento-ambiental)
+- [Empresa de licenciamento ambiental no Rio de Janeiro](/servicos/licenciamento-ambiental/)
 
 **Artigos relacionados:**
 
-- [Licenciamento ambiental no Rio de Janeiro: guia completo](/blog/licenciamento-ambiental)
-- [Quanto custa o licenciamento ambiental no RJ](/blog/quanto-custa-licenciamento-ambiental-rj)
-- [Decreto 50.473/2026: o que muda no licenciamento do RJ](/blog/decreto-50473-2026-licenciamento-ambiental-rj)
+- [Licenciamento ambiental no Rio de Janeiro: guia completo](/blog/licenciamento-ambiental/)
+- [Quanto custa o licenciamento ambiental no RJ](/blog/quanto-custa-licenciamento-ambiental-rj/)
+- [Decreto 50.473/2026: o que muda no licenciamento do RJ](/blog/decreto-50473-2026-licenciamento-ambiental-rj/)

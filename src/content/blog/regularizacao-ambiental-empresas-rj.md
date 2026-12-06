@@ -38,7 +38,7 @@ Muitos empreendedores ainda veem o licenciamento ambiental como mera burocracia.
 <div class="my-8 p-6 lg:p-8 bg-neutral-cream rounded-xl border border-neutral-ink/5">
   <p class="text-lg font-display font-bold text-neutral-ink mb-2">Precisa de ajuda com o licenciamento ambiental da sua empresa?</p>
   <p class="text-neutral-ink-muted mb-4">Nossa equipe oferece diagnóstico gratuito.</p>
-  <a href="/contato" class="btn-luxury">Solicitar Proposta Técnica</a>
+  <a href="/contato/" class="btn-luxury">Solicitar Proposta Técnica</a>
 </div>
 
 ## Passo 1: Diagnóstico Ambiental da Situação Atual
@@ -90,7 +90,7 @@ Antes de protocolar pedidos de licença, a empresa precisa estar cadastrada nos 
 <div class="my-8 p-6 lg:p-8 bg-neutral-cream rounded-xl border border-neutral-ink/5">
   <p class="text-lg font-display font-bold text-neutral-ink mb-2">Documentação ambiental em atraso?</p>
   <p class="text-neutral-ink-muted mb-4">Nossa equipe oferece diagnóstico gratuito.</p>
-  <a href="/contato" class="btn-luxury">Solicitar Proposta Técnica</a>
+  <a href="/contato/" class="btn-luxury">Solicitar Proposta Técnica</a>
 </div>
 
 ## Passo 4: Elaboração dos Estudos e Projetos Ambientais
@@ -171,7 +171,7 @@ Uma consultoria ambiental experiente — como a Ambtec — oferece:
   <div class="relative z-10">
     <p class="text-xl font-display font-bold mb-3">Regularize seu empreendimento com quem entende</p>
     <p class="text-white/60 mb-6">Mais de 200 processos aprovados no RJ. Diagnóstico gratuito.</p>
-    <a href="/contato" class="btn-luxury-gold">Solicitar Orçamento Agora</a>
+    <a href="/contato/" class="btn-luxury-gold">Solicitar Orçamento Agora</a>
   </div>
 </div>
 
@@ -181,11 +181,11 @@ Se sua empresa precisa regularizar a situação ambiental, o momento de agir é 
 
 **Serviços:**
 
-- [Empresa de licenciamento ambiental no Rio de Janeiro](/servicos/licenciamento-ambiental)
-- [Supressão vegetal e poda de árvores no RJ](/servicos/podas-e-supressao-vegetal)
+- [Empresa de licenciamento ambiental no Rio de Janeiro](/servicos/licenciamento-ambiental/)
+- [Supressão vegetal e poda de árvores no RJ](/servicos/podas-e-supressao-vegetal/)
 
 **Artigos relacionados:**
 
-- [Licenciamento ambiental no Rio de Janeiro: guia completo](/blog/licenciamento-ambiental)
-- [Quanto custa o licenciamento ambiental no RJ](/blog/quanto-custa-licenciamento-ambiental-rj)
-- [Decreto 50.473/2026: o que muda no licenciamento do RJ](/blog/decreto-50473-2026-licenciamento-ambiental-rj)
+- [Licenciamento ambiental no Rio de Janeiro: guia completo](/blog/licenciamento-ambiental/)
+- [Quanto custa o licenciamento ambiental no RJ](/blog/quanto-custa-licenciamento-ambiental-rj/)
+- [Decreto 50.473/2026: o que muda no licenciamento do RJ](/blog/decreto-50473-2026-licenciamento-ambiental-rj/)

@@ -38,8 +38,8 @@ Quando o órgão ambiental exige o projeto, em geral pede o PRAD (plano de recup
 
 ## Quando o reflorestamento é exigido
 
-- **Condicionante de licenciamento:** a licença pode exigir recuperação de áreas ou plantio. Veja o [guia de licenciamento ambiental no RJ](/blog/licenciamento-ambiental).
-- **Compensação por supressão de vegetação:** quem suprime vegetação autorizada pode ter de compensar com plantio. Veja [supressão vegetal](/servicos/podas-e-supressao-vegetal) e [compensação ambiental](/servicos/compensacao-ambiental).
+- **Condicionante de licenciamento:** a licença pode exigir recuperação de áreas ou plantio. Veja o [guia de licenciamento ambiental no RJ](/blog/licenciamento-ambiental/).
+- **Compensação por supressão de vegetação:** quem suprime vegetação autorizada pode ter de compensar com plantio. Veja [supressão vegetal](/servicos/podas-e-supressao-vegetal/) e [compensação ambiental](/servicos/compensacao-ambiental/).
 - **Recomposição de APP:** áreas de preservação permanente em margens de rios, nascentes, encostas e topos de morro, conforme o Código Florestal (Lei 12.651/2012).
 - **Termos e autuações:** quando há acordo ou infração ambiental, o órgão pode exigir a recuperação da área.
 - **Projetos voluntários:** empresas que querem recompor áreas por ESG ou outras certificações.
@@ -58,7 +58,7 @@ O reflorestamento reduz a erosão, protege nascentes e matas ciliares, melhora a
 
 ## Quem elabora e executa
 
-O projeto deve ser assinado por profissional habilitado (engenheiro florestal, biólogo ou engenheiro agrônomo). A Ambtec elabora o projeto e executa o plantio e o monitoramento com a mesma equipe que cuida do licenciamento. Conheça o serviço de [reflorestamento e recuperação de áreas degradadas no Rio de Janeiro](/servicos/reflorestamento).
+O projeto deve ser assinado por profissional habilitado (engenheiro florestal, biólogo ou engenheiro agrônomo). A Ambtec elabora o projeto e executa o plantio e o monitoramento com a mesma equipe que cuida do licenciamento. Conheça o serviço de [reflorestamento e recuperação de áreas degradadas no Rio de Janeiro](/servicos/reflorestamento/).
 
 ## Perguntas frequentes
 
@@ -78,6 +78,6 @@ Quando o órgão ambiental exige, em licenciamento, compensação, recomposiçã
   <div class="relative z-10">
     <p class="text-xl font-display font-bold mb-3">Precisa de um projeto de reflorestamento ou PRAD?</p>
     <p class="text-white/60 mb-6">Elaboramos o projeto e executamos o plantio e o monitoramento.</p>
-    <a href="/contato" class="btn-luxury-gold">Solicitar proposta</a>
+    <a href="/contato/" class="btn-luxury-gold">Solicitar proposta</a>
   </div>
 </div>
