@@ -7,7 +7,7 @@ import sitemap from '@astrojs/sitemap';
 export default defineConfig({
   site: 'https://www.licenciamentoambientalrio.com.br',
   output: 'static',
-  integrations: [tailwind(), mdx(), sitemap()],
+  integrations: [tailwind(), mdx(), sitemap({ filter: (page) => !/\/(termos|privacidade)\/?$/.test(page) })],
   build: {
     inlineStylesheets: 'always',
   },
